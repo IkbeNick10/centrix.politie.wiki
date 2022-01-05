@@ -1,1 +1,1 @@
-t
+[Regels](https://github.com/IkbeNick10/bredarp.serverregels/blob/main/github/regels.md#bredarpserverregels)
