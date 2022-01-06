@@ -3,8 +3,8 @@
 Type | Tijd
 --- | ---
 1 | 1 uur
-2 | 3 dagen
-3 | 1 dag
+2 | 1 dag
+3 | 3 dagen
 4 | 1 week
 5 | 2 weken
 6 | 1 maand
