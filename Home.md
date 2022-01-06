@@ -1,1 +1,1 @@
-Welcome to the bredarp.serverregels wiki!
+Welkom op de github (website) van BredaRP!
