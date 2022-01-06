@@ -43,19 +43,73 @@ Corruptie is bijvoorbeeld als je als agent wapens gaat doorverkopen aan burgers/
 * Ambulance: Mensen omhoog helpen (reviven), terwijl ze dood zijn. Hiermee wordt bedoeld dat je mensen revivet terwijl ze een kogel door hun hoofd hebben.
 * ANWB: Gratis auto reparaties. Lees hierover meer in ~~[ANWB (binnenkort)]()~~.
 
-Overtreding hiervan zal resulteren in een **type 7** straf.
+Overtreding hiervan zal resulteren in een **type 8** straf.
 
 ## 1.6 Job Abuse
 Met Job Abuse wordt het misbruiken van rechten/macht bedoeld. Bijvoorbeeld voor de politie kan dit zijn dat je zomaar iemand boeit.
 ### 1.6.1 Geforceerd Job Abuse
 Met Geforceerd Job Abuse wordt bedoeld dat bijvoorbeeld criminelen een politie agent bedreigen en zeggen dat hij iemand voor hun moet boeien.
 
-Overtreding van regel 1.6 (Job Abuse) zal resulteren in een **type 3** straf
+Overtreding van regel 1.6 (Job Abuse) zal resulteren in een **type 4** straf
 
-Overtreding van regel 1.6.1 (Geforceerd Job Abuse) zal resulteren in een **type 3** straf.
+Overtreding van regel 1.6.1 (Geforceerd Job Abuse) zal resulteren in een **type 4** straf.
 
 ## 1.7 Value of Life
 Value of Life is het hechten aan je leven. Hiermee wordt bijvoorbeeld bedoeld dat als je een wapen tegen je hoofd krijgt, je mee moet werken. Je leven is waardevol. Je moet dus ook doen alsof je bang bent.
 ####**Let op**: Hierbij geldt alsnog regel 1.6 en 1.6.1.
 
 Overtreding hiervan zal resulteren in een **type 1** straf.
+
+## 1.8 Baiting
+Baiting betekent uitdagen. Dit wordt in twee categorieën opgedeeld.
+### 1.8.1 Copbaiting
+Copbaiting is het uitdagen van politie zonder roleplay. Dit is bijvoorbeeld expres de hele tijd langs het politie bureau te hard rijden.
+Je kan agenten natuurlijk wel lokken. Dit betekent bijvoorbeeld een achtervolging starten zodat je ze naar een bank kunt leiden voor een overval. Copbaiten mag dus, maar niet zonder roleplay. Als je gewoon zin hebt om in een achtervolging te gaan mag dit dus niet.
+
+Overtreding van regel 1.8.1 zal resulteren in een **type 2** straf.
+
+### 1.8.2 Baiten
+1.8.2 doelt op het uitdagen van bijvoorbeeld een burger/gang. Dit kan bijvoorbeeld zijn dat je iemand uitdaagt om jou te slaan waardoor jij naar de politie kunt gaan om hem aan te geven. 
+
+Overtreding van regel 1.8.2 zal resulteren in een **type 2** straf.
+
+## 1.9 GTA Rijstyle
+GTA Rijstyle is zo simpel als het is. Rijden zoals je in GTA (online/story mode) ook rijdt. 
+1. Een voorbeeld hiervan kan zijn dat je tegen alles aanrijdt (verkeerslichten/-borden). Dit is absoluut verboden.
+2. Een ander voorbeeld is opzettelijk tegen andere voertuigen aanrijden (pitten). Dit mag wel, maar denk realistisch. Bijvoorbeeld een coupé kan geen SUV pitten, maar andersom wel.
+Pitten is toegestaan tot een snelheid van maximaal 100 km/h.
+
+Overtreding hiervan zal resulteren in een **type 3** straf.
+
+## 1.10 Staff abuse
+Staff abuse kan in twee categorieën ingedeeld worden.
+
+1. Als je bijvoorbeeld een stafflid, met goede roleplay, van een dak gooit en diegene gaat in noclip en zorgt er daarmee voor dat ze geen falldamage krijgen, lossen wij dit op. Zorg ervoor dat dit op clip staat.
+2. Als staff je in de discord onterecht mute, kickt of bant (of andere abuse) dan moet je iemand van Beheer contacteren.
+
+Nogmaals wij lossen dit op. Jij hoeft alleen maar een clip te sturen (of een ander soort van geldig bewijs) en dan regelen wij het verder.
+Kijk even in [Handige Tips]() om je hierbij te helpen.
+
+***
+
+# 2.0 Voice Chat
+Hier zijn een aantal regels voor de voice chat.
+
+## 2.1 Earrapen
+Earrapen is opzettelijk een hard geluid maken in je microfoon waardoor andere mensen er last van krijgen. Een voorbeeld hiervan is hard in je microfoon schreeuwen/praten.
+
+Overtreding hiervan zal resulteren in een **type 1** straf.
+
+## 2.2 Voice changer
+Een voice changer is een third party software die zorgt dat je een andere stem krijgt. Dit mag gebruikt worden indien er goede roleplay achter zit. Bijvoorbeeld een overval. Tijdens een onderhandeling/gijzeling is het toegestaan om een voice changer te gebruiken. Echter is het niet toegestaan om je voice changer aan te laten staan.
+
+Overtreding hiervan zal resulteren in een **type 1** straf.
+
+
+***
+
+**Let op:** Deze voice chat regels gelden ook in de discord.
+
+***
+
+Meer regels zullen later toegevoegd worden. Luister ten alle tijden naar staff. Ook al overtreedt jij een regel die hier niet bij staat, maar staff vindt het niet oke, dan luister je naar hen. Hierbij geldt regel 1.10 uiteraard.
