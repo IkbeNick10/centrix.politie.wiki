@@ -5,6 +5,8 @@ Hier staan de regels. Je hebt meerdere soorten. Je kan kiezen uit:
 * [RP Regels](https://github.com/IkbeNick10/bredarp.serverregels/wiki/Regels/#1-rp-regels)
 * ~~[Discord Regels]()~~
 
+Kijk eventjes bij de [straffen](https://github.com/IkbeNick10/bredarp.serverregels/wiki/Straffen#straffen) om te kijken wat de straffen inhouden.
+
 # 1. RP Regels
 Hier staan de regels wat betreft de roleplay in game en de IC (in-character) kanalen in de [discord](https://www.discord.gg/3smhmbGGyq/).
 ## 1.1 RDM
@@ -88,7 +90,7 @@ Staff abuse kan in twee categorieën ingedeeld worden.
 2. Als staff je in de discord onterecht mute, kickt of bant (of andere abuse) dan moet je iemand van Beheer contacteren.
 
 Nogmaals wij lossen dit op. Jij hoeft alleen maar een clip te sturen (of een ander soort van geldig bewijs) en dan regelen wij het verder.
-Kijk even in [Handige Tips]() om je hierbij te helpen.
+Kijk even in [Handige Tips](https://github.com/IkbeNick10/bredarp.serverregels/wiki/Handige-Tips#soon) om je hierbij te helpen.
 
 ***
 
