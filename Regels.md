@@ -21,7 +21,7 @@ Op deze overtreding zal een **type 1** straf staan. Deze straf zal elke keer dat
 
 ## 1.3 Meta-Gaming
 Meta-Gaming is gebruiken maken van third party mods, zoals discord, om informatie te krijgen buiten de game om en die dan in de game te gebruiken. Een voorbeeld hiervan is bellen met elkaar. Het is verboden dit te doen, maar voor nu nog niet.
-###### Zodra er portofoons en/of telefoons in de game komen mag het bovenstaande niet meer. Voor nu dus wel.
+<h6> Zodra er portofoons en/of telefoons in de game komen mag het bovenstaande niet meer. Voor nu dus wel.</h6>
 Informatie uit OOC-Kanalen in game gebruiken is daarin tegen ten strengste verboden.
 Uitzonderingen hierop zijn overheidsportofoons en eventuele discord kanalen van een overheidsdienst/bedrijf.
 
